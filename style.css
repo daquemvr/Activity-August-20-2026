@@ -1,0 +1,224 @@
+/* =========================
+   GENERAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+    padding-bottom: 50px;
+}
+
+
+/* =========================
+   MAIN TITLE
+========================= */
+
+h1 {
+    text-align: center;
+    background: linear-gradient(135deg, #0066ff, #00bfff);
+    color: white;
+    padding: 30px 15px;
+    font-size: 40px;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+hr {
+    border: none;
+    height: 4px;
+    background: #00aaff;
+    margin: 0;
+}
+
+
+/* =========================
+   CONTAINER / CARDS
+========================= */
+
+.container {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+
+/* =========================
+   SECTION TITLES
+========================= */
+
+.container h2 {
+    text-align: center;
+    color: #0066cc;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.container h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: #00bfff;
+    margin: 10px auto;
+    border-radius: 10px;
+}
+
+
+/* =========================
+   PHOTO GALLERY
+========================= */
+
+.favourite-photo {
+    width: 100%;
+}
+
+.container img {
+    width: 23%;
+    height: 220px;
+    object-fit: cover;
+    margin: 1%;
+    border-radius: 15px;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.container img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+
+/* =========================
+   MUSIC SECTION
+========================= */
+
+.Music-playlist {
+    margin-bottom: 20px;
+}
+
+.container p {
+    margin-top: 15px;
+}
+
+audio {
+    width: 100%;
+    margin: 5px 0 15px;
+    border-radius: 10px;
+}
+
+
+/* Music Items */
+
+.music-item {
+    background: #4a73a9;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    border-left: 5px solid #00aaff;
+    transition: 0.3s ease;
+}
+
+.music-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.music-item p {
+    margin: 0 0 8px;
+    font-weight: bold;
+    color: white;
+}
+
+.music-item audio {
+    width: 100%;
+    margin: 0;
+}
+
+
+/* =========================
+   DREAM TRAVEL DESTINATION
+========================= */
+
+.Dream-Travel-Destination {
+    background: linear-gradient(135deg,
+            #e8f7ff,
+            #ffffff);
+
+    padding: 25px;
+    border-radius: 15px;
+
+}
+
+.Dream-Travel-Destination h2 {
+    color: #0066cc;
+}
+
+.Dream-Travel-Destination p {
+    text-align: justify;
+    font-size: 17px;
+    color: #444;
+}
+
+
+/* =========================
+   DESTINATION GRID
+========================= */
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+
+/* =========================
+   DESTINATION CARDS
+========================= */
+
+.destination-card {
+    background: #f8fbff;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #dceeff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.destination-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.destination-card h3 {
+    text-align: center;
+    color: #0066cc;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   VIDEO
+========================= */
+
+.destination-card video {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+
